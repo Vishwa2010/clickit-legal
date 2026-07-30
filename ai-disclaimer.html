@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClickIt — AI Disclaimer</title>
+<style>
+  :root {
+    --ink: #1c1a17;
+    --cream: #f6f2ea;
+    --muted: #6b655c;
+    --rule: #ddd6c9;
+    --accent: #2f4f43;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 24px; margin-bottom: 40px; }
+  .brand { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px; color: var(--accent); }
+  h1 { font-size: 34px; margin: 8px 0 4px; font-weight: 400; }
+  .meta { color: var(--muted); font-size: 14px; font-family: 'Helvetica Neue', Arial, sans-serif; }
+  h2 { font-size: 21px; margin: 44px 0 12px; font-weight: 700; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .callout { background: #ecf1ee; border-left: 3px solid var(--accent); padding: 14px 18px; margin: 20px 0; font-size: 15.5px; }
+  .callout-warn { background: #f3e9e3; border-left: 3px solid #9a4a2e; padding: 14px 18px; margin: 20px 0; font-size: 15.5px; }
+  a { color: var(--accent); }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; font-family: 'Helvetica Neue', Arial, sans-serif; }
+</style>
+</head>
+<body>
+<button onclick="window.history.back()" style="position:fixed;top:calc(env(safe-area-inset-top,16px) + 28px);right:16px;z-index:999;width:36px;height:36px;border-radius:50%;background:rgba(28,26,23,0.08);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:18px;color:#1c1a17;font-family:sans-serif;line-height:1;" aria-label="Close">&#x2715;</button>
+<div class="wrap">
+
+<header>
+  <div class="brand">ClickIt</div>
+  <h1>AI Disclaimer</h1>
+  <div class="meta">Effective date: July 19, 2026 &nbsp;·&nbsp; Last updated: July 19, 2026</div>
+</header>
+
+<p>ClickIt includes optional artificial intelligence (AI) features that analyze photos and text you submit. This page explains what those features do, their limitations, and how your data is handled when you use them.</p>
+
+<div class="callout-warn"><strong>AI outputs are estimates, not facts.</strong> Results from ClickIt's AI features — including location guesses, camera setting suggestions, spot names, and shot tips — may be wrong. Always verify AI-generated information before relying on it.</div>
+
+<h2>1. What AI Features ClickIt Offers</h2>
+<ul>
+  <li><strong>Location suggestions ("I forgot").</strong> When you tap "I forgot" while tagging a post's location, your photo is analyzed by an AI model that returns ranked guesses about where the photo was taken. These are educated guesses — the model reads visual cues like architecture, vegetation, and lighting, but it can and does make mistakes.</li>
+  <li><strong>Auto-detect shot details.</strong> When you tap "Skip — auto-detect and post," your photo is analyzed to estimate likely camera settings (ISO, shutter speed, aperture, focal length) and a shooting tip. These estimates are derived from the visual appearance of the photo, not from EXIF data, and may not match your actual settings.</li>
+  <li><strong>AI spot naming.</strong> When submitting a new photo spot, you can tap "AI detect" to ask the AI to identify the place shown in your photo. The result is a suggestion, not a verified location.</li>
+  <li><strong>AI Shot Plan.</strong> The Shot Planner can generate an AI-written shooting plan for a spot, including suggested times, gear recommendations, and compositional tips. This output is generated text and may contain inaccuracies or suggestions that do not apply to your specific situation.</li>
+</ul>
+
+<h2>2. Who Processes Your Data</h2>
+<p>ClickIt's AI features are powered by <strong>Groq</strong>, a third-party AI inference provider. When you use one of the AI features listed above, the photo or text you submit is sent to Groq's servers for processing.</p>
+<ul>
+  <li>Photos are sent to Groq <strong>only when you actively trigger an AI feature</strong> — not automatically on every photo you take or post.</li>
+  <li>Requests are routed through a secure server-side proxy. Your device never directly communicates with Groq, and AI credentials are never exposed to your device.</li>
+  <li>ClickIt does not use your photos or messages to train AI models.</li>
+  <li>Groq's handling of data is governed by their own privacy policy, available at <a href="https://groq.com/privacy-policy/">groq.com/privacy-policy</a>.</li>
+</ul>
+
+<h2>3. Limitations and Accuracy</h2>
+<div class="callout">AI models produce probabilistic outputs. They can be confidently wrong, reflect biases in their training data, or fail entirely on unusual inputs. Nothing ClickIt's AI features produce should be treated as authoritative.</div>
+<ul>
+  <li><strong>Location guesses</strong> may be wrong, sometimes drastically so. Do not use them to establish or dispute where a photo was taken for any legal, insurance, or evidentiary purpose.</li>
+  <li><strong>Camera setting estimates</strong> are inferred from visual appearance and are frequently imprecise. They are provided as a starting point and should be corrected before sharing.</li>
+  <li><strong>Spot names and shot plans</strong> are suggestions. Verify any location, access information, or safety guidance independently before acting on it.</li>
+  <li>AI features may be unavailable at times due to service outages at Groq or our backend.</li>
+</ul>
+
+<h2>4. Content Moderation AI</h2>
+<p>Before any photo is uploaded to ClickIt, it is screened for explicit content using an automated model that runs <strong>entirely on your device</strong>. Photos flagged as explicit are blocked before upload and never reach our servers or any third-party provider. This screening is separate from the Groq-powered features above and does not involve sending your photos to any external service.</p>
+
+<h2>5. Your Consent</h2>
+<p>AI features are <strong>optional</strong>. You can use ClickIt — posting photos, saving spots, following photographers, and browsing the community — without ever triggering an AI feature. When you create your account, you are asked whether you consent to your photos being processed by Groq for AI features. You can change this choice at any time in Settings.</p>
+<p>Declining AI consent does not affect any core part of the app. You simply will not be able to use the AI-powered features listed in Section 1.</p>
+
+<h2>6. No Professional Advice</h2>
+<p>Nothing produced by ClickIt's AI features constitutes professional advice of any kind — photographic, navigational, legal, or otherwise. AI-generated shot plans, location suggestions, and tips are for general inspiration only. For accurate location information, consult authoritative maps and local sources. For safety at a shooting location, conduct your own assessment.</p>
+
+<h2>7. Contact</h2>
+<p>Questions about how AI is used in ClickIt? Contact us at <a href="mailto:clickit.app01@gmail.com">clickit.app01@gmail.com</a>.</p>
+<p>For more on how we handle your data generally, see our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+<footer>ClickIt · AI Disclaimer · Effective July 19, 2026</footer>
+
+</div>
+</body>
+</html>
